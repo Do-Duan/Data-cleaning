@@ -130,3 +130,13 @@ Các tiêu chí nghiệm thu MVP trong PRD/spec có thể được trình diễn
 Ưu tiên hoàn thành **Giai đoạn 1–4** trước: đây là luồng sản phẩm cốt lõi và không phụ thuộc LLM. Giai đoạn 5 có thể dùng adapter/fallback đơn giản trong demo; giai đoạn 6 tập trung chứng minh dữ liệu được xử lý đúng, có thể truy vết và không tự động sửa khi chưa được duyệt.
 
 Các mốc ngày giả định một người làm trong hai tuần và ưu tiên luồng end-to-end. Có thể chuyển kế hoạch này thành checklist theo ngày hoặc bảng phân công frontend/backend khi cần.
+
+## Theo dõi tiến độ
+
+### Giai đoạn 1 — Chốt nền tảng và hợp đồng dữ liệu
+
+- **Trạng thái:** Đang thực hiện
+- **Cập nhật:** 2026-12-21
+- **Đã hoàn thành:** Tạo cây package backend theo kiến trúc modular monolith trong `backend/app/` và thư mục `backend/migrations/`. Các thư mục đang được giữ bằng `.gitkeep`; chưa thêm mã nguồn.
+- **Còn lại:** Tạo cấu hình dự án/backend, Docker Compose, migration nền tảng, health endpoint và chốt hợp đồng API.
+- **Tiếp theo:** Hoàn tất skeleton và data contract mà chưa triển khai logic nghiệp vụ.
