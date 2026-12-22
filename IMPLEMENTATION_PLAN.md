@@ -138,5 +138,6 @@ Các mốc ngày giả định một người làm trong hai tuần và ưu tiê
 - **Trạng thái:** Đang thực hiện
 - **Cập nhật:** 2026-12-21
 - **Đã hoàn thành:** Tạo package layout; cấu hình dự án Python và Docker image; cấu hình Docker Compose cho frontend, API, worker và PostgreSQL; tạo Alembic migration ban đầu cho metadata; thêm health endpoint có kiểm tra DB; định nghĩa response lỗi chuẩn; thêm typed health API client và hướng dẫn chạy Docker Compose hoặc từng phần trên Windows PowerShell. Đã build/chạy API và worker qua Docker Compose; migration được áp dụng khi API khởi động; health endpoint trả `status=ok`, `database=ok`; API và worker đều healthy.
-- **Còn lại:** Bổ sung endpoint đọc/ghi trạng thái cơ bản theo data contract; luồng nghiệp vụ upload/profile thuộc Giai đoạn 2.
-- **Tiếp theo:** Hoàn thiện API data contract nền tảng, sau đó chuyển sang upload/profile theo Giai đoạn 2.
+- **Tiêu chí hoàn thành:** Repo layout/package; Docker Compose cho frontend/API/worker/PostgreSQL; migration nền tảng; health endpoint có kiểm tra DB; frontend shell/API client; stack khởi động được và migration/health được xác nhận.
+- **Phạm vi tiếp theo:** CRUD nghiệp vụ, upload và profile thuộc Giai đoạn 2. Tiêu chí endpoint ghi/đọc trạng thái đã được bỏ vì không nằm trong phạm vi Giai đoạn 1 đã chốt ở `spec.md`.
+- **Tiếp theo:** Chạy build frontend và kiểm tra toàn bộ stack Compose để chốt Giai đoạn 1.
